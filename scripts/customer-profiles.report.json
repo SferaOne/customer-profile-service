@@ -1,0 +1,1011 @@
+[
+  {
+    "index": 1,
+    "partyType": "PERSON",
+    "payload": {
+      "partyType": "PERSON",
+      "attributes": {
+        "fullName": {
+          "value": "Натан Дорофеевич Котов",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "birthDate": {
+          "value": "2008-08-25",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "8 (685) 608-28-77",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "fomichevairaida@example.org",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "document": {
+          "value": {
+            "type": "PASSPORT_RF",
+            "series": "9166",
+            "number": "431805",
+            "issuedBy": "ЗАО «Горбунов, Миронова и Зимина»",
+            "issuedDate": "2008-11-10"
+          },
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "address": {
+          "value": {
+            "type": "REGISTRATION",
+            "postalCode": "691609",
+            "value": "д. Александров Гай, пр. Рябиновый, д. 6 к. 5/3, 534695"
+          },
+          "source": "FAKER",
+          "confidence": 0.9
+        }
+      }
+    },
+    "partyId": "01a10c0e-3c18-7fd6-af76-151bf1b8127e",
+    "created": {
+      "partyId": "01a10c0e-3c18-7fd6-af76-151bf1b8127e",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "fomichevairaida@example.org",
+        "phone": "8 (685) 608-28-77",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "д. Александров Гай, пр. Рябиновый, д. 6 к. 5/3, 534695",
+          "postalCode": "691609"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "431805",
+          "series": "9166",
+          "issuedBy": "ЗАО «Горбунов, Миронова и Зимина»",
+          "issuedDate": "2008-11-10"
+        },
+        "fullName": "Натан Дорофеевич Котов",
+        "birthDate": "2008-08-25"
+      },
+      "updatedAt": "2026-10-05T12:33:41.912654Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3c18-7fd6-af76-151bf1b8127e",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "fomichevairaida@example.org",
+        "phone": "8 (685) 608-28-77",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "д. Александров Гай, пр. Рябиновый, д. 6 к. 5/3, 534695",
+          "postalCode": "691609"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "431805",
+          "series": "9166",
+          "issuedBy": "ЗАО «Горбунов, Миронова и Зимина»",
+          "issuedDate": "2008-11-10"
+        },
+        "fullName": "Натан Дорофеевич Котов",
+        "birthDate": "2008-08-25"
+      },
+      "updatedAt": "2026-10-05T12:33:41.912654Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 2,
+    "partyType": "PERSON",
+    "payload": {
+      "partyType": "PERSON",
+      "attributes": {
+        "fullName": {
+          "value": "Власов Аникита Изотович",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "birthDate": {
+          "value": "2022-04-14",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "88303458467",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "nataljamuhina@example.org",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "document": {
+          "value": {
+            "type": "PASSPORT_RF",
+            "series": "6788",
+            "number": "198222",
+            "issuedBy": "ООО «Степанов Сергеев»",
+            "issuedDate": "2009-04-29"
+          },
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "address": {
+          "value": {
+            "type": "REGISTRATION",
+            "postalCode": "802308",
+            "value": "п. Плес, наб. Димитрова, д. 5/1, 729982"
+          },
+          "source": "FAKER",
+          "confidence": 0.9
+        }
+      }
+    },
+    "partyId": "01a10c0e-3c6d-76c6-a3b1-f8dcce6f7888",
+    "created": {
+      "partyId": "01a10c0e-3c6d-76c6-a3b1-f8dcce6f7888",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "nataljamuhina@example.org",
+        "phone": "88303458467",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "п. Плес, наб. Димитрова, д. 5/1, 729982",
+          "postalCode": "802308"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "198222",
+          "series": "6788",
+          "issuedBy": "ООО «Степанов Сергеев»",
+          "issuedDate": "2009-04-29"
+        },
+        "fullName": "Власов Аникита Изотович",
+        "birthDate": "2022-04-14"
+      },
+      "updatedAt": "2026-10-05T12:33:41.997376Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3c6d-76c6-a3b1-f8dcce6f7888",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "nataljamuhina@example.org",
+        "phone": "88303458467",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "п. Плес, наб. Димитрова, д. 5/1, 729982",
+          "postalCode": "802308"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "198222",
+          "series": "6788",
+          "issuedBy": "ООО «Степанов Сергеев»",
+          "issuedDate": "2009-04-29"
+        },
+        "fullName": "Власов Аникита Изотович",
+        "birthDate": "2022-04-14"
+      },
+      "updatedAt": "2026-10-05T12:33:41.997376Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 3,
+    "partyType": "PERSON",
+    "payload": {
+      "partyType": "PERSON",
+      "attributes": {
+        "fullName": {
+          "value": "Фомичев Тит Исидорович",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "birthDate": {
+          "value": "1954-06-11",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "8 517 547 99 40",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "margarita1981@example.com",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "document": {
+          "value": {
+            "type": "PASSPORT_RF",
+            "series": "3637",
+            "number": "810273",
+            "issuedBy": "Сергеев Лтд",
+            "issuedDate": "2018-10-22"
+          },
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "address": {
+          "value": {
+            "type": "REGISTRATION",
+            "postalCode": "312510",
+            "value": "с. Крымск, пр. Ставропольский, д. 7/7 к. 46, 937504"
+          },
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "snils": {
+          "value": "244-983-654 57",
+          "source": "FAKER",
+          "confidence": 0.85
+        },
+        "preferredContact": {
+          "value": "EMAIL",
+          "source": "FAKER",
+          "confidence": 1.0
+        }
+      }
+    },
+    "partyId": "01a10c0e-3c7d-768b-a5a5-9fcb7c076956",
+    "created": {
+      "partyId": "01a10c0e-3c7d-768b-a5a5-9fcb7c076956",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "margarita1981@example.com",
+        "phone": "8 517 547 99 40",
+        "snils": "244-983-654 57",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "с. Крымск, пр. Ставропольский, д. 7/7 к. 46, 937504",
+          "postalCode": "312510"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "810273",
+          "series": "3637",
+          "issuedBy": "Сергеев Лтд",
+          "issuedDate": "2018-10-22"
+        },
+        "fullName": "Фомичев Тит Исидорович",
+        "birthDate": "1954-06-11",
+        "preferredContact": "EMAIL"
+      },
+      "updatedAt": "2026-10-05T12:33:42.013028Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3c7d-768b-a5a5-9fcb7c076956",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "margarita1981@example.com",
+        "phone": "8 517 547 99 40",
+        "snils": "244-983-654 57",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "с. Крымск, пр. Ставропольский, д. 7/7 к. 46, 937504",
+          "postalCode": "312510"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "810273",
+          "series": "3637",
+          "issuedBy": "Сергеев Лтд",
+          "issuedDate": "2018-10-22"
+        },
+        "fullName": "Фомичев Тит Исидорович",
+        "birthDate": "1954-06-11",
+        "preferredContact": "EMAIL"
+      },
+      "updatedAt": "2026-10-05T12:33:42.013028Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 4,
+    "partyType": "PERSON",
+    "payload": {
+      "partyType": "PERSON",
+      "attributes": {
+        "fullName": {
+          "value": "Ратибор Егорович Кондратьев",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "birthDate": {
+          "value": "1992-10-12",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "8 (074) 748-4095",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "bobilevaljudmila@example.net",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "document": {
+          "value": {
+            "type": "PASSPORT_RF",
+            "series": "5371",
+            "number": "114223",
+            "issuedBy": "ОАО «Лапина, Мишин и Исакова»",
+            "issuedDate": "2020-11-06"
+          },
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "address": {
+          "value": {
+            "type": "REGISTRATION",
+            "postalCode": "755209",
+            "value": "ст. Сухиничи, пер. Лазо, д. 16, 855109"
+          },
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "preferredContact": {
+          "value": "EMAIL",
+          "source": "FAKER",
+          "confidence": 1.0
+        }
+      }
+    },
+    "partyId": "01a10c0e-3c8b-7806-a9b6-27ae5304693a",
+    "created": {
+      "partyId": "01a10c0e-3c8b-7806-a9b6-27ae5304693a",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "bobilevaljudmila@example.net",
+        "phone": "8 (074) 748-4095",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "ст. Сухиничи, пер. Лазо, д. 16, 855109",
+          "postalCode": "755209"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "114223",
+          "series": "5371",
+          "issuedBy": "ОАО «Лапина, Мишин и Исакова»",
+          "issuedDate": "2020-11-06"
+        },
+        "fullName": "Ратибор Егорович Кондратьев",
+        "birthDate": "1992-10-12",
+        "preferredContact": "EMAIL"
+      },
+      "updatedAt": "2026-10-05T12:33:42.027656Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3c8b-7806-a9b6-27ae5304693a",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "bobilevaljudmila@example.net",
+        "phone": "8 (074) 748-4095",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "ст. Сухиничи, пер. Лазо, д. 16, 855109",
+          "postalCode": "755209"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "114223",
+          "series": "5371",
+          "issuedBy": "ОАО «Лапина, Мишин и Исакова»",
+          "issuedDate": "2020-11-06"
+        },
+        "fullName": "Ратибор Егорович Кондратьев",
+        "birthDate": "1992-10-12",
+        "preferredContact": "EMAIL"
+      },
+      "updatedAt": "2026-10-05T12:33:42.027656Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 5,
+    "partyType": "LEGAL_ENTITY",
+    "payload": {
+      "partyType": "LEGAL_ENTITY",
+      "attributes": {
+        "name": {
+          "value": "АО «Кириллова, Александрова и Кошелев»",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "inn": {
+          "value": "5845941401",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "kpp": {
+          "value": "180817250",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "ogrn": {
+          "value": "3524412568926",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "+7 724 253 1599",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "darja2009@bank.ru",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "legalAddress": {
+          "value": "д. Когалым, ул. Ягодная, д. 3, 521773",
+          "source": "FAKER",
+          "confidence": 1.0
+        }
+      }
+    },
+    "partyId": "01a10c0e-3c99-7a8f-a232-903c2d86fede",
+    "created": {
+      "partyId": "01a10c0e-3c99-7a8f-a232-903c2d86fede",
+      "partyType": "LEGAL_ENTITY",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "inn": "5845941401",
+        "kpp": "180817250",
+        "name": "АО «Кириллова, Александрова и Кошелев»",
+        "ogrn": "3524412568926",
+        "email": "darja2009@bank.ru",
+        "phone": "+7 724 253 1599",
+        "legalAddress": "д. Когалым, ул. Ягодная, д. 3, 521773"
+      },
+      "updatedAt": "2026-10-05T12:33:42.041867Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3c99-7a8f-a232-903c2d86fede",
+      "partyType": "LEGAL_ENTITY",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "inn": "5845941401",
+        "kpp": "180817250",
+        "name": "АО «Кириллова, Александрова и Кошелев»",
+        "ogrn": "3524412568926",
+        "email": "darja2009@bank.ru",
+        "phone": "+7 724 253 1599",
+        "legalAddress": "д. Когалым, ул. Ягодная, д. 3, 521773"
+      },
+      "updatedAt": "2026-10-05T12:33:42.041867Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 6,
+    "partyType": "PERSON",
+    "payload": {
+      "partyType": "PERSON",
+      "attributes": {
+        "fullName": {
+          "value": "Одинцов Тимофей Тимурович",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "birthDate": {
+          "value": "2024-09-21",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "8 (049) 947-51-52",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "svetozar_80@example.com",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "document": {
+          "value": {
+            "type": "PASSPORT_RF",
+            "series": "4409",
+            "number": "399980",
+            "issuedBy": "ОАО «Фокин-Филиппов»",
+            "issuedDate": "2009-07-31"
+          },
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "address": {
+          "value": {
+            "type": "REGISTRATION",
+            "postalCode": "084030",
+            "value": "ст. Снежинск, бул. Войкова, д. 5, 550378"
+          },
+          "source": "FAKER",
+          "confidence": 0.9
+        }
+      }
+    },
+    "partyId": "01a10c0e-3ca9-78fe-9589-4fb88d1d89bd",
+    "created": {
+      "partyId": "01a10c0e-3ca9-78fe-9589-4fb88d1d89bd",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "svetozar_80@example.com",
+        "phone": "8 (049) 947-51-52",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "ст. Снежинск, бул. Войкова, д. 5, 550378",
+          "postalCode": "084030"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "399980",
+          "series": "4409",
+          "issuedBy": "ОАО «Фокин-Филиппов»",
+          "issuedDate": "2009-07-31"
+        },
+        "fullName": "Одинцов Тимофей Тимурович",
+        "birthDate": "2024-09-21"
+      },
+      "updatedAt": "2026-10-05T12:33:42.057442Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3ca9-78fe-9589-4fb88d1d89bd",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "svetozar_80@example.com",
+        "phone": "8 (049) 947-51-52",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "ст. Снежинск, бул. Войкова, д. 5, 550378",
+          "postalCode": "084030"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "399980",
+          "series": "4409",
+          "issuedBy": "ОАО «Фокин-Филиппов»",
+          "issuedDate": "2009-07-31"
+        },
+        "fullName": "Одинцов Тимофей Тимурович",
+        "birthDate": "2024-09-21"
+      },
+      "updatedAt": "2026-10-05T12:33:42.057442Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 7,
+    "partyType": "PERSON",
+    "payload": {
+      "partyType": "PERSON",
+      "attributes": {
+        "fullName": {
+          "value": "Юрий Аксёнович Дмитриев",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "birthDate": {
+          "value": "2014-04-18",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "+7 (731) 098-7796",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "kotovaljubov@example.com",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "document": {
+          "value": {
+            "type": "PASSPORT_RF",
+            "series": "7200",
+            "number": "641842",
+            "issuedBy": "АО «Шаров»",
+            "issuedDate": "2011-08-14"
+          },
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "address": {
+          "value": {
+            "type": "REGISTRATION",
+            "postalCode": "867537",
+            "value": "д. Токсово, ул. Энергетическая, д. 1, 606307"
+          },
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "snils": {
+          "value": "185-624-749 24",
+          "source": "FAKER",
+          "confidence": 0.85
+        }
+      }
+    },
+    "partyId": "01a10c0e-3cb8-72d3-8bbc-6573f1dce835",
+    "created": {
+      "partyId": "01a10c0e-3cb8-72d3-8bbc-6573f1dce835",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "kotovaljubov@example.com",
+        "phone": "+7 (731) 098-7796",
+        "snils": "185-624-749 24",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "д. Токсово, ул. Энергетическая, д. 1, 606307",
+          "postalCode": "867537"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "641842",
+          "series": "7200",
+          "issuedBy": "АО «Шаров»",
+          "issuedDate": "2011-08-14"
+        },
+        "fullName": "Юрий Аксёнович Дмитриев",
+        "birthDate": "2014-04-18"
+      },
+      "updatedAt": "2026-10-05T12:33:42.072633Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3cb8-72d3-8bbc-6573f1dce835",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "kotovaljubov@example.com",
+        "phone": "+7 (731) 098-7796",
+        "snils": "185-624-749 24",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "д. Токсово, ул. Энергетическая, д. 1, 606307",
+          "postalCode": "867537"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "641842",
+          "series": "7200",
+          "issuedBy": "АО «Шаров»",
+          "issuedDate": "2011-08-14"
+        },
+        "fullName": "Юрий Аксёнович Дмитриев",
+        "birthDate": "2014-04-18"
+      },
+      "updatedAt": "2026-10-05T12:33:42.072633Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 8,
+    "partyType": "PERSON",
+    "payload": {
+      "partyType": "PERSON",
+      "attributes": {
+        "fullName": {
+          "value": "Соколова Василиса Константиновна",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "birthDate": {
+          "value": "1960-02-07",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "+7 (659) 854-1780",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "pelageja91@example.com",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "document": {
+          "value": {
+            "type": "PASSPORT_RF",
+            "series": "1262",
+            "number": "897355",
+            "issuedBy": "DDS",
+            "issuedDate": "2014-04-01"
+          },
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "address": {
+          "value": {
+            "type": "REGISTRATION",
+            "postalCode": "820913",
+            "value": "п. Нижний Новгород, алл. Чапаева, д. 11 стр. 814, 908784"
+          },
+          "source": "FAKER",
+          "confidence": 0.9
+        }
+      }
+    },
+    "partyId": "01a10c0e-3cc6-728f-83ff-d250c131beb9",
+    "created": {
+      "partyId": "01a10c0e-3cc6-728f-83ff-d250c131beb9",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "pelageja91@example.com",
+        "phone": "+7 (659) 854-1780",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "п. Нижний Новгород, алл. Чапаева, д. 11 стр. 814, 908784",
+          "postalCode": "820913"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "897355",
+          "series": "1262",
+          "issuedBy": "DDS",
+          "issuedDate": "2014-04-01"
+        },
+        "fullName": "Соколова Василиса Константиновна",
+        "birthDate": "1960-02-07"
+      },
+      "updatedAt": "2026-10-05T12:33:42.086422Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3cc6-728f-83ff-d250c131beb9",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "pelageja91@example.com",
+        "phone": "+7 (659) 854-1780",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "п. Нижний Новгород, алл. Чапаева, д. 11 стр. 814, 908784",
+          "postalCode": "820913"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "897355",
+          "series": "1262",
+          "issuedBy": "DDS",
+          "issuedDate": "2014-04-01"
+        },
+        "fullName": "Соколова Василиса Константиновна",
+        "birthDate": "1960-02-07"
+      },
+      "updatedAt": "2026-10-05T12:33:42.086422Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 9,
+    "partyType": "PERSON",
+    "payload": {
+      "partyType": "PERSON",
+      "attributes": {
+        "fullName": {
+          "value": "Порфирий Ануфриевич Федоров",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "birthDate": {
+          "value": "2011-05-21",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "+7 (552) 559-46-79",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "lukijatitova@example.com",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "document": {
+          "value": {
+            "type": "PASSPORT_RF",
+            "series": "5457",
+            "number": "600178",
+            "issuedBy": "Nordgold",
+            "issuedDate": "2019-11-22"
+          },
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "address": {
+          "value": {
+            "type": "REGISTRATION",
+            "postalCode": "466284",
+            "value": "г. Белорецк, пр. Саратовский, д. 85, 938896"
+          },
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "snils": {
+          "value": "723-852-984 88",
+          "source": "FAKER",
+          "confidence": 0.85
+        }
+      }
+    },
+    "partyId": "01a10c0e-3cd4-7301-a32b-40d86ef80242",
+    "created": {
+      "partyId": "01a10c0e-3cd4-7301-a32b-40d86ef80242",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "lukijatitova@example.com",
+        "phone": "+7 (552) 559-46-79",
+        "snils": "723-852-984 88",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "г. Белорецк, пр. Саратовский, д. 85, 938896",
+          "postalCode": "466284"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "600178",
+          "series": "5457",
+          "issuedBy": "Nordgold",
+          "issuedDate": "2019-11-22"
+        },
+        "fullName": "Порфирий Ануфриевич Федоров",
+        "birthDate": "2011-05-21"
+      },
+      "updatedAt": "2026-10-05T12:33:42.10019Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3cd4-7301-a32b-40d86ef80242",
+      "partyType": "PERSON",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "email": "lukijatitova@example.com",
+        "phone": "+7 (552) 559-46-79",
+        "snils": "723-852-984 88",
+        "address": {
+          "type": "REGISTRATION",
+          "value": "г. Белорецк, пр. Саратовский, д. 85, 938896",
+          "postalCode": "466284"
+        },
+        "document": {
+          "type": "PASSPORT_RF",
+          "number": "600178",
+          "series": "5457",
+          "issuedBy": "Nordgold",
+          "issuedDate": "2019-11-22"
+        },
+        "fullName": "Порфирий Ануфриевич Федоров",
+        "birthDate": "2011-05-21"
+      },
+      "updatedAt": "2026-10-05T12:33:42.10019Z"
+    },
+    "errors": [],
+    "ok": true
+  },
+  {
+    "index": 10,
+    "partyType": "LEGAL_ENTITY",
+    "payload": {
+      "partyType": "LEGAL_ENTITY",
+      "attributes": {
+        "name": {
+          "value": "ИП «Устинов-Коновалова»",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "inn": {
+          "value": "7971237779",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "kpp": {
+          "value": "556070273",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "ogrn": {
+          "value": "9501140651306",
+          "source": "FAKER",
+          "confidence": 1.0
+        },
+        "phone": {
+          "value": "8 (812) 936-3557",
+          "source": "FAKER",
+          "confidence": 0.95
+        },
+        "email": {
+          "value": "vladimir64@npo.info",
+          "source": "FAKER",
+          "confidence": 0.9
+        },
+        "legalAddress": {
+          "value": "клх Ногинск (Моск.), пер. Мира, д. 2 к. 796, 496823",
+          "source": "FAKER",
+          "confidence": 1.0
+        }
+      }
+    },
+    "partyId": "01a10c0e-3ce2-7891-a6ef-9617b1b35238",
+    "created": {
+      "partyId": "01a10c0e-3ce2-7891-a6ef-9617b1b35238",
+      "partyType": "LEGAL_ENTITY",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "inn": "7971237779",
+        "kpp": "556070273",
+        "name": "ИП «Устинов-Коновалова»",
+        "ogrn": "9501140651306",
+        "email": "vladimir64@npo.info",
+        "phone": "8 (812) 936-3557",
+        "legalAddress": "клх Ногинск (Моск.), пер. Мира, д. 2 к. 796, 496823"
+      },
+      "updatedAt": "2026-10-05T12:33:42.114601Z"
+    },
+    "fetched": {
+      "partyId": "01a10c0e-3ce2-7891-a6ef-9617b1b35238",
+      "partyType": "LEGAL_ENTITY",
+      "status": "CANDIDATE",
+      "version": 1,
+      "profile": {
+        "inn": "7971237779",
+        "kpp": "556070273",
+        "name": "ИП «Устинов-Коновалова»",
+        "ogrn": "9501140651306",
+        "email": "vladimir64@npo.info",
+        "phone": "8 (812) 936-3557",
+        "legalAddress": "клх Ногинск (Моск.), пер. Мира, д. 2 к. 796, 496823"
+      },
+      "updatedAt": "2026-10-05T12:33:42.114601Z"
+    },
+    "errors": [],
+    "ok": true
+  }
+]

@@ -1,0 +1,20 @@
+server:
+  port: 8090
+spring:
+  application:
+    name: customer-profile-service
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://172.18.0.1:7678/policy_v4_wm}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+  flyway:
+    enabled: false
+    locations: classpath:db/migration
+logging:
+  level:
+    com.example.cps: INFO
+app:
+  nats:
+    url: ${NATS_URL:nats://172.20.0.1:4222}
+  outbox:
+    poll-ms: 250
